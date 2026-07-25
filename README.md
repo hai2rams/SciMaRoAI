@@ -1,0 +1,3 @@
+# SciMaRoAI
+
+SciMaRoAI application project.
